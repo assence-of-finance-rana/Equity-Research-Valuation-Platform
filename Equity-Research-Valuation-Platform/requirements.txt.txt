@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+plotly
+openpyxl
+jupyter
+notebook
+ipykernel
+sqlite3
+mysql
